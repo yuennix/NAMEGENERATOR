@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filipino & RPW Name Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Filipino & RPW Name Generator</h1>
+            <p>Generate authentic Filipino names or aesthetic RPW names</p>
+            <p class="credit">Created by: Yuen Aquino</p>
+        </div>
+
+        <div class="card">
+            <form id="nameForm">
+                <div class="form-group">
+                    <label for="nameType">Name Type</label>
+                    <select id="nameType" name="nameType">
+                        <option value="filipino">Filipino Names</option>
+                        <option value="rpw">RPW Names</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="gender">Gender</label>
+                    <select id="gender" name="gender">
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="quantity">Quantity (1-100)</label>
+                    <input type="number" id="quantity" name="quantity" min="1" max="100" value="10">
+                </div>
+
+                <button type="submit" class="generate-btn">Generate Names</button>
+            </form>
+        </div>
+
+        <div class="card results" id="results">
+            <h2>Generated Names</h2>
+            <div class="name-list" id="nameList"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
